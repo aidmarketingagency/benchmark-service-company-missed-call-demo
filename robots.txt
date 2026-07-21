@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aidmarketingagency.github.io/benchmark-service-company-missed-call-demo/sitemap.xml
